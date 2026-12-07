@@ -1,0 +1,12 @@
+{
+  "_comment": "注册商/注册人数据示例（格式演示用，机构与归属为虚构示例）。可通过 -registrations 加载。",
+  "domains": [
+    {
+      "domain": "example.com.",
+      "roles": [
+        {"role": "registrar", "organization": "示例注册商（虚构）", "country": "美国", "countryCode": "US"},
+        {"role": "registrant", "organization": "示例机构（虚构）", "country": "中国", "countryCode": "CN"}
+      ]
+    }
+  ]
+}

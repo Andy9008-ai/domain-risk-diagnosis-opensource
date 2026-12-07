@@ -1,0 +1,15 @@
+# 构建产物
+bin/
+*.exe
+risk-server
+
+# 日志与临时输出
+*.log
+*.json.out
+tech*.json
+report*.json
+root.json
+
+# IDE
+.idea/
+.vscode/

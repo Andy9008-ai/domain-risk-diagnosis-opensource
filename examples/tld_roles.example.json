@@ -1,0 +1,10 @@
+{
+  "_comment": "顶级域注册局数据覆盖示例（可在内置数据基础上覆盖或扩充）。",
+  "tlds": [
+    {
+      "tld": "example",
+      "registry": {"organization": "示例注册局（虚构）", "country": "中国", "countryCode": "CN"},
+      "tech": {"organization": "示例技术运营机构（虚构）", "country": "中国", "countryCode": "CN"}
+    }
+  ]
+}
